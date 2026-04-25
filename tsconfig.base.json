@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "types": ["bun-types", "react", "react-dom"],
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@platform/kernel": ["../../gutu-core/framework/core/platform-kernel/src/index.ts"],
+      "@platform/schema": ["../../gutu-core/framework/core/schema/src/index.ts"],
+      "@platform/permissions": ["../../gutu-core/framework/core/permissions/src/index.ts"],
+      "@platform/ui-shell": ["../../libraries/gutu-lib-ui-shell/framework/libraries/ui-shell/src/index.ts"],
+      "@platform/editor-bridge": ["../../libraries/gutu-lib-editor-bridge/framework/libraries/editor-bridge/src/index.ts"],
+      "@platform/collab-realtime": ["../../libraries/gutu-lib-collab-realtime/framework/libraries/collab-realtime/src/index.ts"]
+    },
+    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+  }
+}

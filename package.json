@@ -1,0 +1,11 @@
+{
+  "name": "gutu-plugin-spreadsheet-core",
+  "private": true,
+  "type": "module",
+  "workspaces": ["framework/builtin-plugins/*"],
+  "scripts": {
+    "build": "bun run --cwd framework/builtin-plugins/spreadsheet-core build",
+    "typecheck": "bun run --cwd framework/builtin-plugins/spreadsheet-core typecheck",
+    "test": "bun run --cwd framework/builtin-plugins/spreadsheet-core test"
+  }
+}
