@@ -2,10 +2,16 @@
   "name": "gutu-plugin-spreadsheet-core",
   "private": true,
   "type": "module",
-  "workspaces": ["framework/builtin-plugins/*"],
+  "workspaces": [
+    "framework/builtin-plugins/*"
+  ],
   "scripts": {
-    "build": "bun run --cwd framework/builtin-plugins/spreadsheet-core build",
-    "typecheck": "bun run --cwd framework/builtin-plugins/spreadsheet-core typecheck",
-    "test": "bun run --cwd framework/builtin-plugins/spreadsheet-core test"
+    "build": "cd framework/builtin-plugins/spreadsheet-core && bun run build",
+    "typecheck": "cd framework/builtin-plugins/spreadsheet-core && bun run typecheck",
+    "test": "cd framework/builtin-plugins/spreadsheet-core && bun run test",
+    "test:unit": "cd framework/builtin-plugins/spreadsheet-core && bun run test:unit",
+    "docs:summary": "node scripts/docs-summary.mjs",
+    "docs:check": "node scripts/docs-check.mjs",
+    "ci": "bun run build && bun run typecheck && bun run lint && bun run test && bun run docs:check"
   }
 }
